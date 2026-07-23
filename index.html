@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SOS RESOLVE | Manutenção Industrial de Alta Performance</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Hanken Grotesk & JetBrains Mono -->
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#140d06",
+                        "surface-dim": "#19120a",
+                        "on-tertiary-container": "#004764",
+                        "secondary-fixed": "#d1e4fb",
+                        "tertiary-fixed-dim": "#81cfff",
+                        "on-tertiary-fixed": "#001e2d",
+                        "inverse-surface": "#f0e0d2",
+                        "on-error-container": "#ffdad6",
+                        "on-background": "#f0e0d2",
+                        "on-tertiary": "#00344b",
+                        "background": "#19120a",
+                        "surface-container-high": "#31281f",
+                        "surface-tint": "#ffb961",
+                        "tertiary": "#8cd3ff",
+                        "primary-container": "#f39c12",
+                        "secondary": "#b5c8df",
+                        "outline": "#a18d7a",
+                        "secondary-fixed-dim": "#b5c8df",
+                        "inverse-on-surface": "#382f25",
+                        "on-primary-container": "#603a00",
+                        "on-error": "#690005",
+                        "on-tertiary-fixed-variant": "#004c6b",
+                        "surface-bright": "#41382e",
+                        "outline-variant": "#534434",
+                        "surface-variant": "#3c332a",
+                        "on-secondary-container": "#a4b7cd",
+                        "surface-container": "#261e16",
+                        "on-secondary-fixed-variant": "#36485b",
+                        "on-surface": "#f0e0d2",
+                        "secondary-container": "#36485b",
+                        "on-primary-fixed": "#2b1700",
+                        "error": "#ffb4ab",
+                        "on-primary": "#472a00",
+                        "on-primary-fixed-variant": "#663e00",
+                        "inverse-primary": "#865300",
+                        "tertiary-container": "#10bbff",
+                        "primary": "#ffbe70",
+                        "surface-container-highest": "#3c332a",
+                        "error-container": "#93000a",
+                        "on-surface-variant": "#d8c3ad",
+                        "surface-container-low": "#221a12",
+                        "primary-fixed": "#ffddb9",
+                        "surface": "#19120a",
+                        "primary-fixed-dim": "#ffb961",
+                        "tertiary-fixed": "#c6e7ff",
+                        "on-secondary-fixed": "#091d2e",
+                        "on-secondary": "#203243"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "stack-md": "24px",
+                        "unit": "8px",
+                        "container-max": "1280px",
+                        "stack-sm": "8px",
+                        "stack-lg": "48px"
+                    },
+                    "fontFamily": {
+                        "headline-xl": ["Hanken Grotesk"],
+                        "button": ["Hanken Grotesk"],
+                        "label-caps": ["JetBrains Mono"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "button": ["16px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #19120a;
+            color: #f0e0d2;
+            -webkit-font-smoothing: antialiased;
+        }
+        /* Custom Industrial Accent */
+        .industrial-border {
+            border-left: 4px solid #f39c12;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="bg-background dark:bg-background border-b border-outline-variant dark:border-outline-variant flex justify-between items-center w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto h-16 fixed top-0 left-0 right-0 z-50">
+<div class="text-headline-md font-headline-md font-extrabold text-primary dark:text-primary tracking-tighter">
+            SOS RESOLVE
+        </div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="text-primary font-bold font-label-caps text-label-caps hover:text-primary-fixed-dim transition-colors duration-200" href="#">INÍCIO</a>
+<a class="text-on-surface dark:text-on-surface font-label-caps text-label-caps hover:text-primary-fixed-dim transition-colors duration-200" href="#servicos">SERVIÇOS</a>
+<a class="text-on-surface dark:text-on-surface font-label-caps text-label-caps hover:text-primary-fixed-dim transition-colors duration-200" href="#sobre">ESPECIALIDADE</a>
+</div>
+<a class="bg-primary-container text-on-primary-container px-6 py-2 font-button text-button rounded-sm flex items-center gap-2 hover:opacity-80 transition-all" href="https://wa.me/5567981220073">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+            WhatsApp
+        </a>
+</nav>
+<!-- Hero Section -->
+<header class="relative w-full h-screen min-h-[600px] flex items-center overflow-hidden pt-16">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-black/60 z-10"></div>
+<img alt="Workshop industrial de precisão" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3AWH4HrC_IkVm4p2Pa5_b6tHsPab2-SSlHFY6UY6qa5THxr6PCljJ-uLqKoVL8xVd7ZeD8eH7t5Hasyih58ncplOgpnHliTDir2TpacRUAGa6Yeltrx8bcqz6m-MmQJpZdW9O216sAm5g-yccr2iz6Hp-P2fjZ1jVkVeeX3rD9LcTJTPC9ll6a-CmiSzeFSPskLko4Dm2WpfxRknNVgS-BgQxpXBPEwMxKfaDTdJvxOQ5iKVhoXUps-TQ1y-6wR1XOAQjrc3JaCHL"/>
+</div>
+<div class="relative z-20 max-w-container-max mx-auto px-margin-mobile md:px-gutter w-full">
+<div class="max-w-2xl">
+<span class="inline-block py-1 px-3 bg-primary-container text-on-primary-container font-label-caps text-label-caps mb-stack-md rounded-sm">MANUTENÇÃO TÉCNICA</span>
+<h1 class="font-headline-xl text-headline-xl text-on-background mb-stack-md">
+                    Diagnóstico preciso.<br/>Serviço que você pode confiar.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg border-l-2 border-primary-container pl-6">
+                    Manutenção industrial, elétrica e desentupidora com garantia técnica. Atuamos com precisão absoluta para evitar paradas críticas.
+                </p>
+<div class="flex flex-col sm:flex-row gap-stack-md">
+<a class="bg-primary-container text-on-primary-container font-button text-button px-stack-lg py-4 flex justify-center items-center gap-3 hover:bg-primary transition-colors" href="https://wa.me/5567981220073">
+                        Falar no WhatsApp
+                        <span class="material-symbols-outlined">trending_flat</span>
+</a>
+<a class="border-2 border-primary-container text-primary font-button text-button px-stack-lg py-4 flex justify-center items-center hover:bg-primary-container hover:text-on-primary-container transition-all" href="#servicos">
+                        Nossos Serviços
+                    </a>
+</div>
+</div>
+</div>
+<!-- Bottom Banner Overlay -->
+<div class="absolute bottom-0 left-0 w-full bg-surface-container-lowest/80 backdrop-blur-md border-t border-outline-variant py-4 z-20">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter flex justify-between items-center overflow-x-auto gap-stack-lg whitespace-nowrap scrollbar-hide">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-caps text-label-caps">
+<span class="w-2 h-2 bg-primary"></span> DISPONIBILIDADE 24/7
+                </div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-caps text-label-caps">
+<span class="w-2 h-2 bg-primary"></span> EQUIPE ESPECIALIZADA
+                </div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-caps text-label-caps">
+<span class="w-2 h-2 bg-primary"></span> GARANTIA DE SERVIÇO
+                </div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-caps text-label-caps">
+<span class="w-2 h-2 bg-primary"></span> TECNOLOGIA DE PONTA
+                </div>
+</div>
+</div>
+</header>
+<!-- Services Section -->
+<section class="py-stack-lg bg-surface-dim" id="servicos">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-stack-lg gap-stack-md">
+<div class="max-w-xl">
+<p class="font-label-caps text-label-caps text-primary mb-2">CATÁLOGO TÉCNICO</p>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Excelência Operacional</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+                    Soluções estruturadas para ambientes de alta exigência, garantindo a integridade dos seus sistemas.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Service 1 -->
+<div class="bg-surface-container p-stack-lg border border-outline-variant hover:border-primary transition-colors group">
+<div class="mb-stack-md text-primary">
+<span class="material-symbols-outlined text-[48px]" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Manutenção Elétrica</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                        Inspeção, reparos e instalação de painéis, fiação industrial e sistemas de iluminação técnica com foco em eficiência energética.
+                    </p>
+<div class="h-1 w-0 group-hover:w-full bg-primary transition-all duration-300"></div>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface-container p-stack-lg border border-outline-variant hover:border-primary transition-colors group">
+<div class="mb-stack-md text-primary">
+<span class="material-symbols-outlined text-[48px]" style="font-variation-settings: 'FILL' 1;">water_damage</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Desentupimento Profissional</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                        Equipamentos de última geração para desobstrução de redes de esgoto, pias, ralos e colunas, sem danos estruturais.
+                    </p>
+<div class="h-1 w-0 group-hover:w-full bg-primary transition-all duration-300"></div>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface-container p-stack-lg border border-outline-variant hover:border-primary transition-colors group">
+<div class="mb-stack-md text-primary">
+<span class="material-symbols-outlined text-[48px]" style="font-variation-settings: 'FILL' 1;">handyman</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-stack-sm">Reparos Hidráulicos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                        Manutenção preventiva e corretiva de redes hidráulicas, detecção de vazamentos e substituição de componentes técnicos.
+                    </p>
+<div class="h-1 w-0 group-hover:w-full bg-primary transition-all duration-300"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Context Section -->
+<section class="py-stack-lg bg-background overflow-hidden" id="sobre">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="flex flex-col lg:flex-row items-stretch gap-stack-lg">
+<div class="lg:w-1/2 flex flex-col justify-center">
+<span class="font-label-caps text-label-caps text-primary tracking-widest block mb-4 uppercase">Compromisso com a precisão e segurança</span>
+<h2 class="font-headline-xl text-headline-xl text-on-background mb-stack-md leading-none">
+                        Protocolo de Alta Performance.
+                    </h2>
+<div class="space-y-stack-md">
+<div class="flex gap-stack-md items-start p-stack-md bg-surface-container-low border-l-4 border-primary">
+<span class="material-symbols-outlined text-primary">verified</span>
+<div>
+<h4 class="font-headline-md text-headline-md mb-2">Conformidade Técnica</h4>
+<p class="font-body-md text-on-surface-variant">Operamos rigorosamente sob as normas NR-10 e NR-12, assegurando proteção total ao seu patrimônio.</p>
+</div>
+</div>
+<div class="flex gap-stack-md items-start p-stack-md bg-surface-container-low border-l-4 border-outline-variant">
+<span class="material-symbols-outlined text-outline">timer</span>
+<div>
+<h4 class="font-headline-md text-headline-md mb-2">Resposta Rápida</h4>
+<p class="font-body-md text-on-surface-variant">Logística otimizada para atendimentos de emergência, minimizando o tempo de inatividade operacional.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 relative min-h-[400px]">
+<div class="absolute inset-0 bg-primary/10 mix-blend-overlay z-10 pointer-events-none"></div>
+<img alt="Técnico especialista operando maquinário de precisão em ambiente industrial" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 border-2 border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAymSTgc5kS6FySGsPdj06-RAXuJFdfUO04GmPW2_CVbx4p_RtOEBm8-S_uR8uDoL4UI-Kn013zuQvr5g_I8xZ4cdTxhJo0fQiSxFRWZBzswWxvuV7Gw6wDMnIwOHxPpbBZvSKXsZAyrMkskag7Zcj6Hk2la131JttjdJEZC2s0WIL822Wl_go0MoQAR9Um1jsMRZl3-EpT6tkFiEgTQ_L5VrcNwgrkYpi8QHLTN-_dEKjo71aLiBMf7MX8iQ1lqlEBNZIn7Utr3sU5"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="py-stack-lg relative overflow-hidden bg-surface-container-highest">
+<div class="absolute inset-0 pointer-events-none opacity-5">
+<div class="w-full h-full bg-[radial-gradient(#f39c12_1px,transparent_1px)] [background-size:20px_20px]"></div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter text-center relative z-10">
+<h2 class="font-headline-xl text-headline-xl text-on-surface mb-stack-md">Precisa de um diagnóstico agora?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg max-w-2xl mx-auto">
+                Não espere a falha se tornar um prejuízo maior. Nossa equipe está de prontidão para intervenções rápidas e diagnósticos precisos.
+            </p>
+<div class="inline-flex flex-col items-center gap-stack-md">
+<a class="bg-primary-container text-on-primary-container font-button text-button px-stack-lg py-5 flex items-center gap-4 hover:scale-105 transition-transform" href="https://wa.me/5567981220073">
+<span class="material-symbols-outlined">call</span>
+                    Iniciar Conversa: (67) 98122-0073
+                </a>
+<p class="font-label-caps text-label-caps text-outline uppercase tracking-widest">Atendimento disponível em toda a região</p>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t-2 border-primary dark:border-primary">
+<div class="flex flex-col md:flex-row justify-between items-center w-full py-stack-md px-margin-mobile md:px-gutter max-w-container-max mx-auto gap-stack-md">
+<div class="text-headline-sm font-headline-sm font-black text-on-surface">
+                SOS RESOLVE
+            </div>
+<div class="text-on-surface-variant dark:text-on-surface-variant font-label-caps text-label-caps text-center">
+                © 2024 SOS RESOLVE. INDUSTRIAL MAINTENANCE EXPERTS.
+            </div>
+<div class="flex gap-stack-md">
+<a class="text-primary font-label-caps text-label-caps hover:text-primary transition-colors" href="https://wa.me/5567981220073">WhatsApp</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors" href="#servicos">Services</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors" href="tel:5567981220073">Emergency</a>
+</div>
+</div>
+</footer>
+<!-- Interactive Layer for Atmospheric Effect -->
+<script>
+        document.addEventListener('mousemove', (e) => {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                section.style.setProperty('--mouse-x', `${x}px`);
+                section.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body></html>
